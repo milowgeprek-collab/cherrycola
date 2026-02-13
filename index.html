@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Background Jam</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <img src="wpp.jam.jpg">
+            <h1 id="current-time"></h1>
+            <div class="quotes">
+                <p>"Only I can change my life. No one can do it for me"</p>
+                <h2>cherrycola</h2>
+            </div>
+        </div>
+
+        <script>
+            let time = document.getElementById('current-time');
+                setInterval(() => {
+                let d = new Date();
+                time.innerHTML = d.toLocaleTimeString();
+                }, 1000);
+            
+        </script>
+
+    </body>
+</html>
